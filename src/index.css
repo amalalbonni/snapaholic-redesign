@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:wght@400;500;600&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  /* Brand Colors */
+  --color-brand-navy: #072835;
+  --color-brand-yellow: #FECA04;
+  --color-brand-red: #C4301C;
+
+  /* Additional Accent */
+  --color-mauve: #E9E1E8;
+
+  /* Background Colors */
+  --color-surface: #FFFFFF;
+  --color-surface-soft: #F6F6F6;
+  --color-surface-muted: #EDEDED;
+
+  /* Text Colors */
+  --color-text-main: #072835;
+  --color-text-muted: #516971;
+
+  /* Border */
+  --color-border: #E6E9EB;
+
+  /* Typography */
+  --font-body: "Figtree", sans-serif;
+  --font-heading: "Fraunces", serif;
+}
+
+
+/* Snapaholic Shop - Global Styles */
+
+:root {
+  font-family: "Figtree", sans-serif;
+  color: #072835;
+  background-color: #ffffff;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* Hero Animations */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes floatSoft {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.9s ease-out both;
+}
+
+.animate-fade-in {
+  animation: fadeIn 1.2s ease-out both;
+}
+
+.animate-float-soft {
+  animation: floatSoft 5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up,
+  .animate-fade-in,
+  .animate-float-soft {
+    animation: none;
+  }
+}
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-content-motion {
+  animation: heroFadeUp 1s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-content-motion {
+    animation: none;
+  }
+}
+@keyframes lovedHeartBeat {
+  0%, 100% {
+    transform: scale(1);
+  }
+
+  30% {
+    transform: scale(1.18) rotate(-8deg);
+  }
+
+  60% {
+    transform: scale(1.08) rotate(5deg);
+  }
+}
+
+.group:hover .loved-heart {
+  animation: lovedHeartBeat 0.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .group:hover .loved-heart {
+    animation: none;
+  }
+}
