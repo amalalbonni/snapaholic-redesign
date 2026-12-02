@@ -1,16 +1,65 @@
-# React + Vite
+# Snapaholic — Homepage Redesign
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive homepage redesign for **Snapaholic**, a beauty and cosmetics online store.
 
-Currently, two official plugins are available:
+This project focuses on improving the shopping experience through clearer navigation, simplified product discovery, and a clean visual layout while maintaining the store's original brand identity.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Project Goals
 
-## React Compiler
+- Improve navigation and product discovery.
+- Reduce visual clutter and unnecessary content repetition.
+- Highlight trust signals and essential store information.
+- Create a smooth and responsive shopping experience.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Key Features
 
-## Expanding the ESLint configuration
+- Responsive homepage for desktop and mobile.
+- Interactive navigation and product search.
+- Product categories and featured product tabs.
+- Interactive product cards and shopping cart.
+- Featured brands section.
+- FAQ section.
+- Newsletter interface.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Technologies Used
+
+- React
+- Vite
+- Tailwind CSS
+- JavaScript
+- Lucide React
+
+## UX Audit & Design Rationale
+
+The UX report explains the main usability issues identified in the original homepage, the design solutions implemented, and the UX laws behind the design decisions.
+
+[View UX Audit & Design Rationale](docs/UX-Audit-and-Rationale.pdf)
+
+## Getting Started
+
+To run the project locally:
+
+1. Clone the repository:
+
+   `git clone https://github.com/amalalbonni/snapaholic-redesign.git`
+
+2. Navigate to the project folder:
+
+   `cd snapaholic-redesign`
+
+3. Install dependencies:
+
+   `npm install`
+
+4. Start the development server:
+
+   `npm run dev`
+
+## Project Scope
+
+This project focuses on the homepage redesign and front-end implementation. The shopping cart is interactive locally, while payment processing and newsletter submission are not connected to a live backend.
+
+---
+
+**Snapaholic Homepage Redesign**  
+UI Design · UX Improvement · Front-End Development
